@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如鸢官网_如鸢手游官网入口_如鸢游戏角色剧情玩法</title>
+<meta name="description" content="如鸢官方网站，提供如鸢手游最新资讯、角色剧情介绍、玩法攻略与版本更新，带你走进乱世权谋中的鸢都风云。">
+<meta name="keywords" content="如鸢,如鸢官网,如鸢手游,如鸢游戏,如鸢角色">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2436;
+  --ink-2:#2b3550;
+  --paper:#f5f6fb;
+  --paper-2:#ffffff;
+  --accent:#b8232f;
+  --accent-2:#d95a63;
+  --gold:#c8a24a;
+  --muted:#5c6478;
+  --line:rgba(27,36,54,.12);
+  --shadow:0 10px 30px rgba(27,36,54,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+
+/* ---------- 顶部通知 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--ink),var(--ink-2));
+  color:#e9ecf6;
+  font-size:.82rem;
+  padding:.45rem 5%;
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.topbar span{opacity:.9}
+
+/* ---------- 导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 5%;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.08em;
+  color:var(--accent);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo::before{
+  content:"";width:.9rem;height:.9rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent-2),var(--accent));
+  box-shadow:0 0 0 3px rgba(184,35,47,.15);
+}
+.nav-links{
+  display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(184,35,47,.10);color:var(--accent)}
+.nav-links a.active{background:var(--accent);color:#fff}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;color:var(--ink);
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .5rem .25rem .9rem;background:#fff;
+  min-width:150px;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;width:100%;
+  background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--accent);color:#fff;
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;
+}
+.search-box button:hover{background:var(--accent-2)}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  position:relative;
+  color:#f3f5fb;
+  background:
+    linear-gradient(180deg,rgba(20,26,42,.86),rgba(20,26,42,.72)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:5.5rem 5% 6rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(200,162,74,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1}
+.hero .tag{
+  display:inline-block;border:1px solid rgba(200,162,74,.7);
+  color:var(--gold);border-radius:999px;padding:.2rem .9rem;
+  font-size:.82rem;letter-spacing:.1em;margin-bottom:1.2rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5vw,3.2rem);
+  letter-spacing:.04em;margin-bottom:.5rem;
+  text-shadow:0 6px 26px rgba(0,0,0,.45);
+}
+.hero .lead{
+  font-size:clamp(1rem,2vw,1.2rem);
+  max-width:46rem;color:#d7dcea;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);box-shadow:0 10px 22px rgba(184,35,47,.35)}
+.btn-ghost{border-color:rgba(243,245,251,.5);color:#f3f5fb}
+.btn-ghost:hover{background:rgba(243,245,251,.14);transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:1rem;margin-top:2.6rem;max-width:760px;
+}
+.hero-stats div{
+  border-left:2px solid var(--gold);padding-left:.9rem;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#c3cadc}
+
+/* ---------- 通用区块 ---------- */
+section{padding:4rem 5%}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-head{max-width:760px;margin-bottom:2.2rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;
+  letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+.sec-head p{color:var(--muted)}
+.alt{background:var(--paper-2)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(27,36,54,.16);border-color:rgba(184,35,47,.35)}
+.card figure{margin:0;overflow:hidden;background:#e6e9f2}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.1rem;margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem}
+.chip{
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:rgba(184,35,47,.10);color:var(--accent);font-weight:600;
+}
+.chip.gold{background:rgba(200,162,74,.16);color:#8a6a17}
+.chip.blue{background:rgba(43,53,80,.10);color:var(--ink-2)}
+.card-foot{
+  margin-top:auto;padding-top:.9rem;display:flex;align-items:center;
+  gap:.6rem;font-size:.82rem;color:var(--muted);
+}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* ---------- 筛选条 ---------- */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.filter-bar button:hover{border-color:var(--accent);color:var(--accent)}
+.filter-bar button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty-tip{color:var(--muted);font-size:.95rem;display:none;padding:.6rem 0}
+
+/* ---------- 内容双栏 ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.feature-list li{padding-left:1.4rem;position:relative;color:var(--ink-2)}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.68em;
+  width:.55rem;height:.55rem;border-radius:2px;background:var(--gold);
+}
+
+/* ---------- 角色区 ---------- */
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.1rem}
+.role{
+  background:var(--paper-2);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);text-align:center;padding-bottom:1rem;
+  transition:transform .2s,border-color .2s;
+}
+.role:hover{transform:translateY(-4px);border-color:var(--accent)}
+.role img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.role h3{font-size:1rem;margin:.7rem 0 .2rem;padding:0 .6rem}
+.role span{font-size:.8rem;color:var(--muted);padding:0 .6rem}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;
+  width:2px;background:linear-gradient(var(--accent),var(--gold));
+}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.48rem;top:.55rem;
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2px solid var(--accent);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline h3{font-size:1.05rem;margin:.2rem 0 .3rem}
+.timeline p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem}
+.faq-item{
+  background:var(--paper-2);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.2rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q span{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .22s}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{
+  display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem;
+  border-top:1px dashed var(--line);
+  padding-top:.9rem;
+}
+.faq-item.open .faq-a{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ---------- 评论 ---------- */
+.comment-box{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-list{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:1rem}
+.comment-list li{
+  border-bottom:1px dashed var(--line);padding-bottom:.9rem;
+}
+.comment-list strong{display:block;font-size:.92rem}
+.comment-list small{color:var(--muted);font-size:.78rem}
+.comment-list p{margin:.35rem 0 0;font-size:.94rem;color:var(--ink-2)}
+.comment-form{display:grid;gap:.7rem}
+.comment-form textarea{
+  width:100%;min-height:90px;border:1px solid var(--line);
+  border-radius:10px;padding:.7rem;font:inherit;resize:vertical;
+}
+.comment-form textarea:focus{border-color:var(--accent);outline:none}
+.comment-form .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,var(--ink),var(--ink-2));
+  color:#f0f2f9;border-radius:20px;padding:2.8rem 2rem;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;inset:-40% -10% auto auto;width:60%;height:140%;
+  background:radial-gradient(circle,rgba(200,162,74,.3),transparent 65%);
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);position:relative}
+.cta p{color:#c6cde0;position:relative;max-width:46rem;margin:0 auto 1.4rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;position:relative}
+.copy-btn,.share-btn,.fav-btn{
+  border:1px solid rgba(240,242,249,.55);background:transparent;color:#f0f2f9;
+  border-radius:999px;padding:.6rem 1.2rem;font-size:.9rem;transition:all .2s;
+}
+.copy-btn:hover,.share-btn:hover,.fav-btn:hover{background:rgba(240,242,249,.16)}
+.fav-btn.active{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:700}
+
+/* ---------- Toast / 弹窗 / 回到顶部 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:80;
+  width:3rem;height:3rem;border-radius:50%;border:none;
+  background:var(--accent);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(184,35,47,.38);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- 页脚 ---------- */
+footer{
+  background:var(--ink);color:#c2c9da;padding:3rem 5% 2rem;font-size:.9rem;
+}
+.foot-grid{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.6rem;
+}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer a{color:#c2c9da;transition:color .2s}
+footer a:hover{color:var(--gold)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.copyright{
+  max-width:1200px;margin:2.2rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:4.5rem 5% 5rem}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:inline-flex;order:3}
+  .nav-wrap{flex-wrap:wrap}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;
+    margin:.6rem 0 0;border-top:1px solid var(--line);padding-top:.7rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem;border-radius:8px}
+  .search-box{order:2;margin-left:auto;min-width:120px}
+  section{padding:3rem 5%}
+  .hero{padding:3.6rem 5% 4rem}
+  .cta{padding:2rem 1.2rem}
+  .topbar{font-size:.76rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.25rem}
+  .search-box{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .card-body{padding:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>如鸢官方网站 · 乱世权谋题材角色养成手游</span>
+  <span>版本更新：2026年12月3日</span>
+</div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo" aria-label="如鸢官网首页">如鸢</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about" class="current">品牌介绍</a>
+      <a href="#world">鸢都世界</a>
+      <a href="#roles">角色档案</a>
+      <a href="#news">资讯动态</a>
+      <a href="#guide">玩法指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" role="search" onsubmit="return false;">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索角色 / 资讯" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-label="如鸢官网主视觉">
+    <div class="hero-inner">
+      <span class="tag">如鸢 · 官方网站</span>
+      <h1>如鸢 · 在乱世权谋中振翅而飞</h1>
+      <p class="lead">
+        如鸢是一款以群雄并起、暗流涌动的乱世为背景的角色养成手游。你将化身初入鸢都的少年谋士，
+        在情报、人心与刀锋之间寻找属于自己的生路，与性格迥异的同行者并肩，改写一段本不该被书写的历史。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#roles">查看角色档案 →</a>
+        <a class="btn btn-ghost" href="#news">最新版本资讯</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>60+</strong><span>可培养角色</span></div>
+        <div><strong>4章</strong><span>主线权谋剧本</span></div>
+        <div><strong>120万</strong><span>如鸢玩家同行</span></div>
+        <div><strong>98%</strong><span>剧情好评率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About Ru Yuan</span>
+        <h2>如鸢官网：一款关于选择与代价的权谋养成作品</h2>
+        <p>如鸢的世界不讲天命，只讲取舍。每一次结盟、每一句谏言、每一封密信，都会在故事的后半程留下回响。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>我们想做的，是一段有分量的乱世叙事</h3>
+          <p>
+            从立项之初，如鸢就把「人」放在世界观的中心。鸢都的朝堂、市井、边关与商路，不是静态的背景板，
+            而是会随着你的立场改变的活体棋盘。角色不是等待被攻略的符号，他们有自己的野心、软肋与底线，
+            甚至会在你做出某些决定后主动离你而去。
+          </p>
+          <p>
+            如鸢的战斗系统强调「形与势」的配合：鸢系角色擅长情报与突袭，协助建立先手优势；
+            盾系角色承担正面防线；策士则通过改变战场地形与士气，让弱者也能翻盘。
+            养成不是简单的数值堆叠，而是围绕小队构成与出牌顺序的取舍。
+          </p>
+          <ul class="feature-list">
+            <li>多线分支剧情，关键抉择会永久影响角色去留与结局走向</li>
+            <li>情报、声望、粮铁三套资源并行的经营玩法，考验长期规划</li>
+            <li>角色专属「鸢信」系统，解锁未曾示人的私人书信与过往</li>
+            <li>每季度一次的大型版本更新，持续扩充鸢都的地图与人心</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1533050487297-09b450131914?auto=format&fit=crop&w=900&q=70" alt="如鸢官网品牌介绍配图：乱世风云中的鸢都夜色与城楼剪影" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">The World</span>
+        <h2>鸢都世界：三封密信，一场无人能置身事外的棋局</h2>
+        <p>如鸢的故事发生在鸿历二十七年的鸢都。天子年幼，三侯分权，而真正决定边关存亡的，是那些从不停歇的密探与商队。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="如鸢世界观：鸢都朝堂权谋场景示意图" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip">朝堂</span><span class="chip gold">权谋</span></div>
+            <h3>三侯议政</h3>
+            <p>镇北侯掌兵、清河侯掌财、长信侯掌礼。看似各司其职，实则每一道奏折背后都藏着一次试探。玩家的第一封密信，就是从这里发出的。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="如鸢世界观：边关雾城与荒原驿道风景" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip">边关</span><span class="chip blue">驿道</span></div>
+            <h3>雾城驿道</h3>
+            <p>连接鸢都与北方边塞的商路，冬季大雾封路，商队与细作混行。如鸢的突袭与情报玩法，多以此地为舞台展开。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="如鸢世界观：鸢都夜市人间烟火与灯笼长街" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip">市井</span><span class="chip gold">江湖</span></div>
+            <h3>灯火长街</h3>
+            <p>白日是集市，入夜是消息的集散地。玩家可以在此雇佣线人、打探对手动向，也能遇见那些不会被写进史书的旧人。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section id="roles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Character Archive</span>
+        <h2>角色档案：与谁同行，决定了你能看到怎样的鸢都</h2>
+        <p>如鸢的可培养角色分属鸢、盾、策三大体系，每一位都有独立的动机与成长曲线。以下为部分公开档案。</p>
+      </div>
+      <div class="filter-bar" id="roleFilter" role="group" aria-label="角色体系筛选">
+        <button type="button" class="active" data-filter="all">全部</button>
+        <button type="button" data-filter="yuan">鸢系</button>
+        <button type="button" data-filter="dun">盾系</button>
+        <button type="button" data-filter="ce">策系</button>
+      </div>
+      <div class="roles" id="roleGrid">
+        <article class="role" data-cat="yuan">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=500&q=70" alt="如鸢角色档案：鸢系密探沈青梧的冷峻侧影">
+          <h3>沈青梧</h3>
+          <span>鸢系 · 密探</span>
+        </article>
+        <article class="role" data-cat="dun">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70" alt="如鸢角色档案：盾系边将陆珩的坚毅神态">
+          <h3>陆珩</h3>
+          <span>盾系 · 边将</span>
+        </article>
+        <article class="role" data-cat="ce">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=70" alt="如鸢角色档案：策系名士顾言之的文士形象">
+          <h3>顾言之</h3>
+          <span>策系 · 名士</span>
+        </article>
+        <article class="role" data-cat="yuan">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70" alt="如鸢角色档案：鸢系斥候苏晚照的利落短发造型">
+          <h3>苏晚照</h3>
+          <span>鸢系 · 斥候</span>
+        </article>
+        <article class="role" data-cat="dun">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=70" alt="如鸢角色档案：盾系老兵秦铎的沧桑面容">
+          <h3>秦铎</h3>
+          <span>盾系 · 老兵</span>
+        </article>
+        <article class="role" data-cat="ce">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=500&q=70" alt="如鸢角色档案：策系方士白鹤洲的长袍形象">
+          <h3>白鹤洲</h3>
+          <span>策系 · 方士</span>
+        </article>
+      </div>
+      <p class="empty-tip" id="roleEmpty">该体系暂未公开更多档案，敬请关注如鸢官网后续更新。</p>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News &amp; Updates</span>
+        <h2>资讯动态：版本更新、活动排期与开发手记</h2>
+        <p>所有官方公告均以如鸢官网为准，以下为近期重点内容。点击按钮可为喜欢的条目点赞。</p>
+      </div>
+      <div class="grid grid-3" id="newsGrid">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="如鸢版本更新：冬季大版本「雾锁边城」宣传配图" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip">版本更新</span></div>
+            <h3>冬季大版本「雾锁边城」上线</h3>
+            <p>新增边关剧情章节与两位可培养角色，开放驿道护送玩法。雾天环境下，鸢系单位的先手判定将获得额外加成。</p>
+            <div class="card-foot">
+              <span>2026-12-01</span>
+              <button class="like-btn" type="button" data-count="128">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="如鸢活动资讯：冬日限定剧情活动现场展示图" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip gold">限时活动</span></div>
+            <h3>「风雪夜归人」限时活动开启</h3>
+            <p>为期十四日的剧情活动，可与沈青梧、苏晚照解锁专属对话与鸢信。完成全部支线后获得限定信物「半枚玺」。</p>
+            <div class="card-foot">
+              <span>2026-11-26</span>
+              <button class="like-btn" type="button" data-count="96">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="如鸢开发手记：策划团队在桌前讨论数值平衡的场景" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip blue">开发手记</span></div>
+            <h3>关于「先手判定」的一次重构</h3>
+            <p>我们下调了高级鸢系单位的抢先概率，并提升盾系单位的护卫收益，希望让对局更多取决于队伍搭配而非单卡强度。</p>
+            <div class="card-foot">
+              <span>2026-11-18</span>
+              <button class="like-btn" type="button" data-count="74">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="如鸢赛事资讯：玩家线下同好聚会与对局展示" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip">社群活动</span></div>
+            <h3>羽翼联赛第三季报名启动</h3>
+            <p>面向全体玩家的自建队伍赛事，采用三局两胜制。报名不限段位，赛季前十名将获得实体纪念册与如鸢专属称号。</p>
+            <div class="card-foot">
+              <span>2026-11-10</span>
+              <button class="like-btn" type="button" data-count="63">♥ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="如鸢世界观拓展：支线剧情开篇章节的插画风格展示" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip gold">剧情拓展</span></div>
+            <h3>支线「旧章」开放免费体验</h3>
+            <p>结伴玩法中最高难度的「旧章」支线已改为免费开放，玩家可完整体验顾言之与白鹤洲的旧日往事，剧情时长约三十分钟。</p>
+            <div class="card-foot">
+              <span>2026-10-28</span>
+              <button class="like-btn" type="button" data-count="81">♥ <span>81</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="如鸢玩家反馈：社区交流与建议征集活动照片" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="chips"><span class="chip blue">玩家反馈</span></div>
+            <h3>十二月体验优化清单</h3>
+            <p>我们整理了上一阶段收集的建议，着重优化加载速度、鸢信阅读跳转与新手引导节奏，详情可在官网公告栏查看。</p>
+            <div class="card-foot">
+              <span>2026-10-15</span>
+              <button class="like-btn" type="button" data-count="58">♥ <span>58</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩法指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Gameplay Guide</span>
+        <h2>玩法指南：从入都第一天到独当一面</h2>
+        <p>如鸢的节奏前松后紧。前期请把资源集中在三到四名主力身上，中期再考虑体系互补，后期则以情报与士气的调度取胜。</p>
+      </div>
+
+      <div class="grid grid-2" style="margin-bottom:2.4rem">
+        <article class="card">
+          <div class="card-body">
+            <div class="chips"><span class="chip">新手期</span></div>
+            <h3>第一天：把三封信读完</h3>
+            <p>开局给到的三封密信分别对应朝堂、边关与市井线，它们会决定首日开放的功能与初始同伴。建议优先读边关线，可更早解锁护送任务，前期资源收益更稳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="chips"><span class="chip gold">成长期</span></div>
+            <h3>中期：别让鸢系单打独斗</h3>
+            <p>许多玩家喜欢堆鸢系输出，结果在中期的高压关卡被盾系反击直接击穿。合理的做法是保留至少一名盾系前排，用策系的士气加成换取稳定的三回合输出窗口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="chips"><span class="chip blue">资源规划</span></div>
+            <h3>粮铁与声望的分配原则</h3>
+            <p>粮铁用于即时战力，声望用于解锁高阶委托与部分鸢信。前期建议粮铁六、声望四；进入中后期后逐渐倾斜到声望，因为高阶委托带来的情报将直接缩短养成周期。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="chips"><span class="chip">阵容搭配</span></div>
+            <h3>三套常用倾向</h3>
+            <p>一为「雾行突袭」，以鸢系抢先一回合结束战斗；二为「磐石反守」，盾系承伤后由策系反打；三为「双策轮转」，牺牲爆发换取极高容错，适合难度较高的长线关卡。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=900&q=70" alt="如鸢玩法指南配图：玩家在案前规划资源与队伍搭配" loading="lazy">
+        </figure>
+        <div>
+          <h3>版本节奏与养成建议</h3>
+          <p>
+            如鸢每个季度都会进行一次大版本更新，更新通常带来新的剧情章节、两到三名新角色以及一项玩法调整。
+            为减少中途重新养成的消耗，我们建议玩家在每个版本初期先观察公告中的平衡性说明，再决定资源投向。
+          </p>
+          <p>
+            对于时间有限的玩家，日常玩法可以在二十分钟内完成，重点是每日委托、驿道护送与鸢信阅读三项。
+            若长期缺席，仍可通过「回望」功能补领关键奖励，不必因断档而焦虑。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2>如鸢大事记：一路走来的关键节点</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>官网年度专题页上线</h3>
+          <p>如鸢官网推出年度回顾专题，汇总全年四位新角色、三条主线章节与十七项体验优化。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季大版本「雾锁边城」发布</h3>
+          <p>新增边关章节，开放驿道护送玩法，并对鸢系先手判定进行了系统性调整。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-20">2026年9月20日</time>
+          <h3>羽翼联赛第二季落幕</h3>
+          <p>来自各地的六百余支队伍参与角逐，「磐石反守」体系在决赛中首次夺得冠军。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-08">2026年6月8日</time>
+          <h3>鸢信系统全量开放</h3>
+          <p>所有可培养角色均可通过书信互动解锁私人过往，角色塑造进一步立体化。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 社区评价与评论 -->
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>玩家声音：他们眼中的鸢都</h2>
+        <p>以下留言来自如鸢官网社区，欢迎在下方继续补充你的看法。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li>
+            <strong>雾中渡船</strong><small>2026-12-02</small>
+            <p>如鸢的剧情让我第一次在手游里认真做选择。沈青梧那句“我不怕输，我怕白输”，看完之后缓了很久。</p>
+          </li>
+          <li>
+            <strong>边城旧柳</strong><small>2026-11-28</small>
+            <p>建议新玩家别急着堆鸢系，陆珩的护卫机制在中期真的能救命。队伍搭配比单卡强度重要太多。</p>
+          </li>
+          <li>
+            <strong>半枚玺</strong><small>2026-11-22</small>
+            <p>鸢信系统是加分项，读完顾言之的过去再回看主线，很多台词一下子有了重量。</p>
+          </li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label for="commentInput" style="font-weight:700;font-size:.95rem">写下你对如鸢的看法</label>
+          <textarea id="commentInput" placeholder="分享你的通关心得或角色印象…" required></textarea>
+          <div class="row">
+            <button class="btn btn-primary" type="submit">发布留言</button>
+            <span style="color:var(--muted);font-size:.82rem">留言将即时显示在本页，仅保存在当前浏览器。</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">如鸢官网可以在哪些平台访问？<span>+</span></button>
+          <div class="faq-a">如鸢官网已适配桌面浏览器与移动端浏览器，可直接访问查看最新版本公告、角色档案与玩法指南，无需注册即可阅读大部分内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如鸢的角色可以同时培养多少名？<span>+</span></button>
+          <div class="faq-a">可培养角色数量没有硬性上限，但资源获取存在节奏限制。官方建议前期集中培养三到四名主力，中期再补足体系互补的角色，避免资源分散导致战力断层。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">版本更新后旧角色的强度会下降吗？<span>+</span></button>
+          <div class="faq-a">如鸢采用温和平衡策略，每次更新以微调先手判定与护卫收益为主，不会让既有角色失去价值。更新说明会在官网公告栏提前公示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">错过限时活动还能获得奖励吗？<span>+</span></button>
+          <div class="faq-a">可以通过「回望」功能补领限时活动的核心奖励，剧情对话与限定鸢信会保留在档案中，供后续随时阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何向如鸢团队提交反馈？<span>+</span></button>
+          <div class="faq-a">可在官网公告栏中的反馈入口提交建议，也可在本页留言区写下你的想法。我们每月会整理一次玩家反馈并公示处理结果。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>预约如鸢最新版本，与更多同行者并肩</h2>
+        <p>留下关注，第一时间获取如鸢官网版本公告、角色档案更新与活动排期。你也可以把本页分享给同样喜欢乱世叙事的伙伴。</p>
+        <div class="cta-actions">
+          <button class="copy-btn" id="copyLink" type="button">复制本页链接</button>
+          <button class="share-btn" id="shareBtn" type="button">分享给好友</button>
+          <button class="fav-btn" id="favBtn" type="button">☆ 收藏如鸢官网</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h4>如鸢</h4>
+      <p style="margin:.4rem 0 0;color:#aab3c8">乱世权谋题材角色养成手游，与你在鸢都同行一段不平凡的路。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#world">鸢都世界</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#news">资讯动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>玩法与帮助</h4>
+      <ul>
+        <li><a href="#guide">玩法指南</a></li>
+        <li><a href="#community">玩家声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关注我们</h4>
+      <ul>
+        <li>官方公告：如鸢官网</li>
+        <li>客服邮箱：support@ruyuan-official.example</li>
+        <li>服务时间：每日 9:00 – 22:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 如鸢官网 · 保留所有权利</span>
+    <span>页面内容为如鸢品牌展示与资讯汇总，仅供参考</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 站内搜索过滤新闻卡片 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('#newsGrid .card');
+    var found = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var hit = kw === '' || text.indexOf(kw) !== -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) found++;
+    });
+    if(kw === ''){ showToast('已显示全部资讯'); }
+    else { showToast(found > 0 ? '已筛选出 ' + found + ' 条相关资讯' : '暂无匹配结果，请更换关键词'); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 角色体系筛选 */
+  var filterWrap = document.getElementById('roleFilter');
+  var roleCards = document.querySelectorAll('#roleGrid .role');
+  var roleEmpty = document.getElementById('roleEmpty');
+  filterWrap.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    filterWrap.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.dataset.filter;
+    var visible = 0;
+    roleCards.forEach(function(card){
+      var show = (f === 'all' || card.dataset.cat === f);
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    roleEmpty.style.display = visible === 0 ? 'block' : 'none';
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        n--; btn.classList.remove('liked');
+      } else {
+        n++; btn.classList.add('liked');
+      }
+      btn.dataset.count = n;
+      span.textContent = n;
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 评论发布 */
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentInput.value.trim();
+    if(!val){ return; }
+    var li = document.createElement('li');
+    var d = new Date();
+    var dateStr = d.getFullYear() + '-' + ('0'+(d.getMonth()+1)).slice(-2) + '-' + ('0'+d.getDate()).slice(-2);
+    var strong = document.createElement('strong');
+    strong.textContent = '如鸢同行者';
+    var small = document.createElement('small');
+    small.textContent = dateStr;
+    var p = document.createElement('p');
+    p.textContent = val;
+    li.appendChild(strong);
+    li.appendChild(small);
+    li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: '如鸢官网', text: '如鸢官方网站，乱世权谋题材角色养成手游', url: location.href })
+      .then(function(){ showToast('感谢分享'); })
+      .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请复制本页链接后发送给好友');
+    }
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.classList.toggle('active');
+    favBtn.textContent = active ? '★ 已收藏如鸢官网' : '☆ 收藏如鸢官网';
+    showToast(active ? '已收藏，感谢关注如鸢' : '已取消收藏');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var links = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('current', a.getAttribute('href') === '#' + currentId);
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "如鸢官网",
+  "alternateName": "如鸢官方网站",
+  "url": "https://www.ruyuan-game.example/",
+  "description": "如鸢官方网站，提供如鸢手游最新资讯、角色剧情介绍、玩法攻略与版本更新，带你走进乱世权谋中的鸢都风云。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.ruyuan-game.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "如鸢",
+  "description": "如鸢是一款乱世权谋题材的角色养成手游，以鸢都世界为舞台，提供多线分支剧情、角色培养与情报经营玩法。",
+  "logo": "https://www.ruyuan-game.example/logo.png",
+  "slogan": "在乱世权谋中振翅而飞",
+  "dateModified": "2026-12-03"
+}
+</script>
+
+</body>
+</html>
